@@ -1,0 +1,8 @@
+Decision texts: not protected by copyright (Bangui Agreement, Annex VII, article 6: official texts of a
+legislative, administrative or judicial nature).
+
+Source dataset: "OHADA CCJA Court Decisions Corpus", Maathis-com, https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus,
+licensed CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only,
+summaries, headnotes and commentary removed, split one file per decision.
+
+Lexifina's own contributions (file layout, commit metadata): CC0 1.0.
