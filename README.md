@@ -1,4 +1,4 @@
-# Guinée : décisions de justice (privé)
+# Guinée : décisions de justice
 
 Décisions de justice relatives à la Guinée, une par fichier : `<juridiction>/<année>/<date>-<numéro>.md`. Un commit par
 décision, daté à midi (Africa/Conakry, UTC+0) du jour de la décision ; trailers `Decided`, `Court`, `Source`,
